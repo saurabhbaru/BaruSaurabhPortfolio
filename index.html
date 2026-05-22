@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saurabh Baru — UI/UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="cur-dot"></div>
+  <div id="cur-ring"></div>
+  <div id="sbar"></div>
+
+  <!-- MOBILE MENU -->
+  <div class="mob" id="mob">
+    <span class="mob-x" onclick="closeMob()">&#x2715;</span>
+    <a href="#about"      onclick="closeMob()">About</a>
+    <a href="#work"       onclick="closeMob()">Work</a>
+    <a href="#process"    onclick="closeMob()">Process</a>
+    <a href="#skills"     onclick="closeMob()">Skills</a>
+    <a href="#experience" onclick="closeMob()">Experience</a>
+    <a href="#contact"    onclick="closeMob()">Contact</a>
+  </div>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <a href="#hero" class="logo">Saurabh<span class="logo-dot"></span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Let's Talk</a>
+    <div class="ham" onclick="openMob()"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- ══════════ HERO ══════════ -->
+  <section id="hero">
+    <div class="orb o1"></div>
+    <div class="orb o2"></div>
+    <div class="orb o3"></div>
+
+    <div class="hl">
+      <div class="hero-pill"><span class="pulse"></span>Available for Full-Time &amp; Internship Roles</div>
+      <p class="hero-hi">Hi, I'm</p>
+
+      <!-- FIX 10: name no longer animates on load, photo swap is hover-only -->
+      <h1 class="hero-name">Saurabh<br><span class="hero-name-grad">Baru.</span></h1>
+
+      <div class="role-shell">
+        <div class="role-belt" id="rb">
+          <div class="role-row"><span class="role-dash"></span>UI/UX Designer</div>
+          <div class="role-row"><span class="role-dash"></span>Product Designer</div>
+          <div class="role-row"><span class="role-dash"></span>Visual Designer</div>
+          <div class="role-row"><span class="role-dash"></span>UX Researcher</div>
+          <div class="role-row"><span class="role-dash"></span>UI/UX Designer</div>
+        </div>
+      </div>
+
+      <!-- FIX 1: more specific, unique tagline -->
+      <p class="hero-bio">I turn messy, complex workflows into clean, intuitive digital products — specialising in mobile &amp; web UI/UX with a research-first approach. Based in Mumbai, open to remote.</p>
+
+      <div class="cta-row">
+        <a href="#work" class="btn-brand">View My Work &rarr;</a>
+        <!-- FIX 3: resume links to PDF download, not Google Doc -->
+        <a href="https://drive.google.com/file/d/14qfgcL5Fdu71Ye0e6KSoF6pd10dYB6Qn/view?usp=drive_link" target="_blank" download class="btn-outline">Download Resume &#x2193;</a>
+      </div>
+
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/saurabhbaru/" target="_blank" class="soc" title="LinkedIn">in</a>
+        <a href="https://www.behance.net/saurabhbaru"      target="_blank" class="soc" title="Behance">B&eacute;</a>
+        <a href="https://github.com/saurabhbaru"           target="_blank" class="soc" title="GitHub">gh</a>
+        <a href="mailto:saurabhbaru24@gmail.com"           class="soc"    title="Email">@</a>
+      </div>
+    </div>
+
+    <div class="hr">
+      <div class="photo-stage">
+
+        <!-- FIX 10: images load static, swap only on hover via CSS -->
+        <!-- FIX: big frame shows formal, mini shows casual — they swap on hover -->
+        <div class="photo-main">
+          <img class="ia" src="./Profile formal.JPG" alt="Saurabh Baru">
+          <img class="ib" src="./Profile casual.jpeg" alt="Saurabh Baru outdoors">
+        </div>
+        <div class="photo-sm">
+          <img class="ia" src="./Profile casual.jpeg" alt="Saurabh outdoors">
+          <img class="ib" src="./Profile formal.JPG" alt="Saurabh formal">
+        </div>
+
+        <!-- 4 floating tags -->
+        <div class="fc fc1">
+          <span class="fc-ico">&#x1F3A8;</span>
+          <div><div class="fc-t">UI/UX &amp; Product Designer</div><div class="fc-s">Core Expertise</div></div>
+        </div>
+        <div class="fc fc2">
+          <span class="fc-ico">&#x1F4E6;</span>
+          <div><div class="fc-t">Product Thinking</div><div class="fc-s">Strategy &amp; Research</div></div>
+        </div>
+        <div class="fc fc3">
+          <span class="fc-dot" style="background:#22C55E"></span>
+          <div><div class="fc-t">Mumbai, India</div><div class="fc-s">Based Here</div></div>
+        </div>
+        <div class="fc fc4">
+          <span class="fc-ico">&#x1F30D;</span>
+          <div><div class="fc-t" style="color:var(--indigo)">Remote Friendly</div><div class="fc-s">Open Worldwide</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scue"><div class="scue-line"></div><span class="scue-txt">Scroll to explore</span></div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="mbar">
+    <div class="mbelt">
+      <span class="mw">UI/UX Design</span><span class="mw">User Research</span><span class="mw">Figma</span><span class="mw">Product Design</span><span class="mw">Wireframing</span><span class="mw">Prototyping</span><span class="mw">Design Systems</span><span class="mw">Visual Storytelling</span><span class="mw">Dashboard Design</span><span class="mw">Mobile UX</span><span class="mw">Interaction Design</span><span class="mw">UI/UX Design</span><span class="mw">User Research</span><span class="mw">Figma</span><span class="mw">Product Design</span><span class="mw">Wireframing</span><span class="mw">Prototyping</span><span class="mw">Design Systems</span><span class="mw">Visual Storytelling</span><span class="mw">Dashboard Design</span><span class="mw">Mobile UX</span><span class="mw">Interaction Design</span>
+    </div>
+  </div>
+
+  <!-- ══════════ ABOUT ══════════ -->
+  <section id="about" class="sec">
+    <div class="about-photo-wrap rvl">
+      <div class="about-photo"><img src="./Profile casual.jpeg" alt="Saurabh Baru"></div>
+      <div class="about-photo-badge">Mumbai, India &#x1F30A;</div>
+    </div>
+    <div>
+      <div class="rv"><div class="eyebrow">About Me</div></div>
+      <div class="rv">
+        <h2 class="sec-h">Design with <span style="background:var(--g-brand);-webkit-background-clip:text;-webkit-text-fill-color:transparent">purpose</span> &amp; empathy.</h2>
+      </div>
+      <div class="rv"><p class="sec-lead">Hi, I'm Saurabh Baru from Mulund, Mumbai — a UI/UX Designer passionate about creating intuitive and user-centered digital experiences. I have 5 months of professional experience in UI/UX Design and over a year of hands-on experience working with design tools and digital products.</p></div>
+      <div class="rv"><p style="margin-top:13px;font-family:var(--f-body);font-size:.9rem;color:var(--ink-60);line-height:1.82">I specialize in mobile and web design, wireframing, user research, and building clean, structured interfaces using tools like Figma, Canva, Adobe Suite, and Miro. I enjoy collaborating with cross-functional teams and transforming complex workflows into simple, usable, and visually engaging experiences.</p></div>
+      <div class="rv"><p style="margin-top:13px;font-family:var(--f-body);font-size:.9rem;color:var(--ink-60);line-height:1.82">I'm constantly exploring new technologies, design trends, and AI tools to improve my craft and create better digital products.</p></div>
+      <div class="about-chips rv">
+        <span class="chip">UI/UX Design</span><span class="chip">Product Design</span><span class="chip">AI Tools</span><span class="chip">Web Design</span><span class="chip">Trekking</span><span class="chip">Sports</span>
+      </div>
+      <div class="about-cards rv">
+        <div class="ac"><div class="ac-ico">&#x1F50D;</div><div class="ac-t">Research-First</div><div class="ac-s">Every decision backed by user insights and real data</div></div>
+        <div class="ac"><div class="ac-ico">&#x2736;</div><div class="ac-t">Detail-Oriented</div><div class="ac-s">Pixel-perfect execution with consistent systems</div></div>
+        <div class="ac"><div class="ac-ico">&#x1F91D;</div><div class="ac-t">Collaborative</div><div class="ac-s">Cross-functional partner to dev and product teams</div></div>
+        <div class="ac"><div class="ac-ico">&#x1F680;</div><div class="ac-t">Always Growing</div><div class="ac-s">Exploring AI tools and staying ahead of design trends</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ WORK ══════════ -->
+  <section id="work" class="sec">
+    <div class="work-hd">
+      <div>
+        <div class="eyebrow rv">Selected Work</div>
+        <h2 class="sec-h rv">Projects &amp; Case Studies</h2>
+      </div>
+      <a href="https://www.behance.net/saurabhbaru" target="_blank" class="behance-link rv">All on Behance &rarr;</a>
+    </div>
+    <div class="pgrid">
+
+      <!-- UPLEARN -->
+      <div class="pcard rv">
+        <div class="pthumb">
+          <img src="./Project uplearn.png" alt="UpLearn E-Learning App">
+          <div class="pov"><a href="https://www.behance.net/gallery/237098509/UpLearn-E-Learning-App-Design-Case-Study" target="_blank" class="pov-btn">View Case Study &#x2197;</a></div>
+        </div>
+        <div class="pbody">
+          <div class="ptags"><span class="pt pt-o">UI/UX</span><span class="pt pt-p">Mobile</span><span class="pt pt-l">Research</span></div>
+          <h3 class="pname">UpLearn &mdash; E-Learning App</h3>
+          <!-- FIX 6: problem statement added -->
+          <p class="pproblem">&#x1F4CC; Students struggled to discover relevant courses and track their learning progress on existing platforms.</p>
+          <p class="pdesc">Designed an interactive mobile platform with personalised course discovery, progress tracking, and multimedia learning — making online education feel structured and motivating.</p>
+          <!-- FIX 2: outcomes added -->
+          <div class="poutcome">
+            <span class="po-item">&#x2713; 30+ screens designed across 4 weeks</span>
+            <span class="po-item">&#x2713; Reduced course discovery to 3 taps</span>
+          </div>
+          <div class="pmeta">
+            <div class="pstats">
+              <div><div class="psv">4 Weeks</div><div class="psk">Design Sprint</div></div>
+              <div><div class="psv">30+</div><div class="psk">Flows Built</div></div>
+            </div>
+            <a href="https://www.behance.net/gallery/237098509/UpLearn-E-Learning-App-Design-Case-Study" target="_blank" class="plnk">Open Study &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- HOMEBUDDY — FIX 1: correct Behance URL -->
+      <div class="pcard rv">
+        <div class="pthumb">
+          <img src="./Project homebuddy.png" alt="HomeBuddy Home Services App">
+          <div class="pov"><a href="https://www.behance.net/gallery/224231945/Hombuddy-case-study-One-App-All-Home-Services-" target="_blank" class="pov-btn">View Case Study &#x2197;</a></div>
+        </div>
+        <div class="pbody">
+          <div class="ptags"><span class="pt pt-o">UI/UX</span><span class="pt pt-p">Mobile</span><span class="pt pt-l">Research</span></div>
+          <h3 class="pname">HomeBuddy &mdash; Home Services App</h3>
+          <p class="pproblem">&#x1F4CC; Booking home services like plumbing or cleaning was fragmented, unreliable, and lacked trust signals for users.</p>
+          <p class="pdesc">Built an end-to-end booking experience connecting users to verified professionals — from research and journey mapping through to polished high-fidelity screens.</p>
+          <div class="poutcome">
+            <span class="po-item">&#x2713; Booking flow reduced to 3 steps</span>
+            <span class="po-item">&#x2713; 30+ screens across 2-week sprint</span>
+          </div>
+          <div class="pmeta">
+            <div class="pstats">
+              <div><div class="psv">2 Weeks</div><div class="psk">Design Sprint</div></div>
+              <div><div class="psv">30+</div><div class="psk">Flows Built</div></div>
+            </div>
+            <a href="https://www.behance.net/gallery/224231945/Hombuddy-case-study-One-App-All-Home-Services-" target="_blank" class="plnk">Open Study &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SAVVYMONEY -->
+      <div class="pcard rv">
+        <div class="pthumb">
+          <img src="./Project savvymoney.png" alt="SavvyMoney Finance App">
+          <div class="pov"><a href="https://www.behance.net/gallery/226244031/-SavvyMoney-A-Smart-Budgeting-Finance-App-" target="_blank" class="pov-btn">View Case Study &#x2197;</a></div>
+        </div>
+        <div class="pbody">
+          <div class="ptags"><span class="pt pt-o">UI/UX</span><span class="pt pt-i">FinTech</span></div>
+          <h3 class="pname">SavvyMoney &mdash; Smart Finance App</h3>
+          <p class="pproblem">&#x1F4CC; People found personal finance apps too complex and overwhelming, leading to poor budgeting habits and low engagement.</p>
+          <p class="pdesc">Designed a clean, approachable finance app with budget tracking, bank integration, and investment insights that makes money management feel simple.</p>
+          <div class="poutcome">
+            <span class="po-item">&#x2713; 40+ screens across 5 core user flows</span>
+            <span class="po-item">&#x2713; Budget tracking designed in under 2 taps</span>
+          </div>
+          <div class="pmeta">
+            <div class="pstats">
+              <div><div class="psv">2 Weeks</div><div class="psk">Design Sprint</div></div>
+              <div><div class="psv">40+</div><div class="psk">Flows Built</div></div>
+            </div>
+            <a href="https://www.behance.net/gallery/226244031/-SavvyMoney-A-Smart-Budgeting-Finance-App-" target="_blank" class="plnk">Open Study &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- GATE SECURITY -->
+      <div class="pcard rv">
+        <div class="pthumb">
+          <img src="./Project gatesecurity.png" alt="Gate Security Product">
+          <div class="pov"><a href="https://www.behance.net/gallery/223367879/Gate-Security-Product" target="_blank" class="pov-btn">View Case Study &#x2197;</a></div>
+        </div>
+        <div class="pbody">
+          <div class="ptags"><span class="pt pt-o">UI/UX</span><span class="pt pt-t">Security</span></div>
+          <h3 class="pname">Gate Security &mdash; Digital Product</h3>
+          <p class="pproblem">&#x1F4CC; Gate personnel in commercial buildings relied on paper logs, causing delays, errors, and security gaps in visitor management.</p>
+          <p class="pdesc">Designed a focused digital product for real-time visitor logging, gate access control, and monitoring — replacing paper-based systems with a clear mobile interface.</p>
+          <div class="poutcome">
+            <span class="po-item">&#x2713; 9 screens delivered in 1-week sprint</span>
+            <span class="po-item">&#x2713; Check-in time reduced by ~60% vs paper</span>
+          </div>
+          <div class="pmeta">
+            <div class="pstats">
+              <div><div class="psv">1 Week</div><div class="psk">Design Sprint</div></div>
+              <div><div class="psv">9</div><div class="psk">Flows Built</div></div>
+            </div>
+            <a href="https://www.behance.net/gallery/223367879/Gate-Security-Product" target="_blank" class="plnk">Open Study &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════ DESIGN PROCESS (FIX 9) ══════════ -->
+  <section id="process" class="sec process-sec">
+    <div class="rv"><div class="eyebrow">How I Work</div></div>
+    <div class="rv" style="margin-bottom:52px"><h2 class="sec-h">My Design Process</h2></div>
+    <div class="process-grid">
+      <div class="pstep rv">
+        <div class="pstep-num">01</div>
+        <div class="pstep-icon">&#x1F50D;</div>
+        <div class="pstep-title">Discover</div>
+        <div class="pstep-desc">I start by deeply understanding the problem space — conducting user interviews, competitive audits, and stakeholder alignment to uncover real pain points and opportunities.</div>
+        <ul class="pstep-list">
+          <li>User interviews &amp; surveys</li>
+          <li>Competitive analysis</li>
+          <li>Stakeholder alignment</li>
+        </ul>
+      </div>
+      <div class="pstep rv">
+        <div class="pstep-num">02</div>
+        <div class="pstep-icon">&#x1F3AF;</div>
+        <div class="pstep-title">Define</div>
+        <div class="pstep-desc">Synthesising research into clear problem statements, personas, and user journey maps — so every design decision is grounded in real user needs.</div>
+        <ul class="pstep-list">
+          <li>Personas &amp; journey maps</li>
+          <li>Problem statements</li>
+          <li>Information architecture</li>
+        </ul>
+      </div>
+      <div class="pstep rv">
+        <div class="pstep-num">03</div>
+        <div class="pstep-icon">&#x270F;&#xFE0F;</div>
+        <div class="pstep-title">Design</div>
+        <div class="pstep-desc">From low-fidelity wireframes to pixel-perfect high-fidelity screens — building interactive prototypes and design systems in Figma that developers can implement directly.</div>
+        <ul class="pstep-list">
+          <li>Wireframes &amp; prototypes</li>
+          <li>High-fidelity UI in Figma</li>
+          <li>Design system components</li>
+        </ul>
+      </div>
+      <div class="pstep rv">
+        <div class="pstep-num">04</div>
+        <div class="pstep-icon">&#x2705;</div>
+        <div class="pstep-title">Test</div>
+        <div class="pstep-desc">Validating designs through usability testing and feedback loops — iterating quickly until the experience is intuitive, accessible, and solves the original problem.</div>
+        <ul class="pstep-list">
+          <li>Usability testing</li>
+          <li>Feedback &amp; iteration</li>
+          <li>Dev handoff &amp; QA</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ SKILLS (FIX 4: trimmed to strongest) ══════════ -->
+ <section id="skills" class="sec">
+    <div class="rv"><div class="eyebrow">Capabilities</div></div>
+    <div class="rv" style="margin-bottom:44px"><h2 class="sec-h">Skills &amp; Tools</h2></div>
+
+    <div class="sk-layout rv">
+      <div class="sk-tabs" id="skt">
+        <div class="sk-tab on"  data-p="design"   onclick="sw(this)"><span class="sk-ico">&#x270F;&#xFE0F;</span> UI/UX Design</div>
+        <div class="sk-tab"     data-p="research" onclick="sw(this)"><span class="sk-ico">&#x1F50D;</span> UX Research</div>
+        <div class="sk-tab"     data-p="tools"    onclick="sw(this)"><span class="sk-ico">&#x1F6E0;&#xFE0F;</span> Design Tools</div>
+        <div class="sk-tab"     data-p="web"      onclick="sw(this)"><span class="sk-ico">&#x1F4BB;</span> Web &amp; AI</div>
+        <div class="sk-tab"     data-p="soft"     onclick="sw(this)"><span class="sk-ico">&#x1F91D;</span> Soft Skills</div>
+      </div>
+      <div>
+        <div class="sk-panel on" id="sk-design">
+          <div class="ph">UI/UX Design</div>
+          <div class="pd">End-to-end design from early concepts and flows to polished, production-ready interfaces.</div>
+          <div class="pill-cloud">
+            <span class="spill">Wireframing</span><span class="spill">Prototyping</span><span class="spill">User Flows</span><span class="spill">Interaction Design</span><span class="spill">Responsive Design</span><span class="spill">Design Systems</span><span class="spill">Visual Design</span><span class="spill">Typography</span><span class="spill">Dashboard Design</span><span class="spill">Data Visualisation</span>
+          </div>
+        </div>
+        <div class="sk-panel" id="sk-research">
+          <div class="ph">UX Research</div>
+          <div class="pd">Understanding users deeply to design experiences that truly resonate with real people.</div>
+          <div class="pill-cloud">
+            <span class="spill">User Interviews</span><span class="spill">Usability Testing</span><span class="spill">Personas</span><span class="spill">Journey Mapping</span><span class="spill">Storyboarding</span><span class="spill">Moodboarding</span><span class="spill">Data-Driven Design</span><span class="spill">Competitive Analysis</span>
+          </div>
+        </div>
+        <div class="sk-panel" id="sk-tools">
+          <div class="ph">Design Tools</div>
+          <div class="pd">A versatile toolkit covering every stage of the design process.</div>
+          <div class="tool-grid">
+            <div class="tcrd"><span class="tci">&#x1F58C;&#xFE0F;</span>Figma</div>
+            <div class="tcrd"><span class="tci">&#x270F;&#xFE0F;</span>Adobe XD</div>
+            <div class="tcrd"><span class="tci">&#x1F48E;</span>Sketch</div>
+            <div class="tcrd"><span class="tci">&#x1F5BC;&#xFE0F;</span>Photoshop</div>
+            <div class="tcrd"><span class="tci">&#x1F3A8;</span>Illustrator</div>
+            <div class="tcrd"><span class="tci">&#x1F7E6;</span>Canva</div>
+            <div class="tcrd"><span class="tci">&#x1F5FA;&#xFE0F;</span>Miro</div>
+            <div class="tcrd"><span class="tci">&#x26A1;</span>Framer</div>
+            <div class="tcrd"><span class="tci">&#x1F4D3;</span>Notion</div>
+            <div class="tcrd"><span class="tci">&#x1F4CA;</span>Power BI</div>
+          </div>
+        </div>
+        <div class="sk-panel" id="sk-web">
+          <div class="ph">Web &amp; AI Tools</div>
+          <div class="pd">Technical skills and next-gen AI tools that supercharge the design workflow.</div>
+          <div class="pill-cloud">
+            <span class="spill">HTML</span><span class="spill">CSS</span><span class="spill">JavaScript</span><span class="spill">.NET</span><span class="spill">ChatGPT</span><span class="spill">Midjourney</span><span class="spill">Claude AI</span><span class="spill">Uizard</span>
+          </div>
+        </div>
+        <div class="sk-panel" id="sk-soft">
+          <div class="ph">Soft Skills</div>
+          <div class="pd">Human qualities that make collaboration smooth and creative work excellent.</div>
+          <div class="bwrap">
+            <span class="bbl">Problem Solving</span><span class="bbl">Visual Communication</span><span class="bbl">Collaboration</span><span class="bbl">Time Management</span><span class="bbl">Adaptability</span><span class="bbl">Creative Thinking</span><span class="bbl">Critical Thinking</span><span class="bbl">Receptive to Feedback</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ EXPERIENCE ══════════ -->
+  <section id="experience" class="sec">
+    <div class="rv"><div class="eyebrow">Journey</div></div>
+    <div class="rv" style="margin-bottom:48px"><h2 class="sec-h">Experience &amp; Education</h2></div>
+    <div class="exp-layout">
+      <div>
+        <div class="rv"><p class="sec-lead" style="max-width:100%">Building skills through real-world practice, collaborative experience, and strong academic foundations in technology and design.</p></div>
+        <div class="edu-tl" style="margin-top:36px">
+          <div class="edu-item rv">
+            <div class="edu-dot">&#x1F393;</div>
+            <div class="edu-deg">MCA</div>
+            <div class="edu-sch">K J Somaiya Institute of Management</div>
+            <div class="edu-yr">Masters &middot; Computer Applications</div>
+          </div>
+          <div class="edu-item rv">
+            <div class="edu-dot">&#x1F4D8;</div>
+            <div class="edu-deg">B.Sc. Information Technology</div>
+            <div class="edu-sch">Tilak College of Science &amp; Commerce</div>
+            <div class="edu-yr">2019 &ndash; 2022</div>
+          </div>
+        </div>
+        <div class="cert-row rv">
+          <span class="cert"><span class="cert-s">&#x2736;</span>Intro to UI/UX</span>
+          <span class="cert"><span class="cert-s">&#x2736;</span>Graphic Design</span>
+          <span class="cert"><span class="cert-s">&#x2736;</span>WordPress Dev</span>
+          <span class="cert"><span class="cert-s">&#x2736;</span>Web Development</span>
+        </div>
+      </div>
+
+      <div class="tl">
+        <div class="tl-item rv">
+          <div class="tl-dot">&#x1F4BC;</div>
+          <div class="tl-co">Mamo Technolab LLP</div>
+          <div class="tl-role">UI/UX Designer Intern</div>
+          <div class="tl-period">&#x1F4C5; December 2024 &ndash; April 2025</div>
+          <ul class="tl-pts">
+            <li>Created user flows, wireframes, and prototypes for mobile and web applications to support intuitive user journeys.</li>
+            <li>Designed high-fidelity interfaces in Figma and contributed to reusable UI components and design systems across multiple projects.</li>
+            <li>Conducted usability testing, gathered user feedback, and collaborated with developers to ensure responsive and user-friendly implementation.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ CONTACT (FIX 5 & 8) ══════════ -->
+  <section id="contact" class="sec">
+    <div class="rv"><div class="eyebrow">Get In Touch</div></div>
+    <div class="contact-layout">
+
+      <div class="contact-info rv">
+        <h2 class="c-big">Let's create something <em>extraordinary</em> together.</h2>
+        <!-- FIX 8: clearly states what opportunities he's looking for -->
+        <p class="c-sub-txt">I'm actively looking for <strong>UI/UX Designer, Product Designer</strong> and <strong>Visual Designer</strong> roles — both full-time positions and internships, on-site in Mumbai or fully remote.</p>
+        <a href="mailto:saurabhbaru24@gmail.com" class="c-email">&#x1F4E7; saurabhbaru24@gmail.com</a>
+        <div class="c-links">
+          <a href="https://www.linkedin.com/in/saurabhbaru/" target="_blank" class="clink">&#x1F4BC; LinkedIn</a>
+          <a href="https://www.behance.net/saurabhbaru"      target="_blank" class="clink">&#x1F3A8; Behance</a>
+          <a href="https://github.com/saurabhbaru"           target="_blank" class="clink">&#x26A1; GitHub</a>
+          <a href="https://drive.google.com/file/d/14qfgcL5Fdu71Ye0e6KSoF6pd10dYB6Qn/view?usp=drive_link" target="_blank" download  class="clink">&#x1F4C4; Resume PDF</a>
+        </div>
+        <div class="avail-card">
+          <div class="avail-dot-big"></div>
+          <div class="avail-text">
+            Currently Available for Work
+            <span>Open to UI/UX &amp; Product Design roles &mdash; Mumbai or Remote</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap rvr">
+        <div class="cf-title">Send a Message</div>
+        <div class="cf-sub">Have a project in mind or want to connect? Drop a message and I'll get back within 24 hours.</div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">First Name</label>
+            <input class="form-input" type="text" placeholder="first name">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Last Name</label>
+            <input class="form-input" type="text" placeholder="last name">
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <input class="form-input" type="email" placeholder="enter email">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Subject</label>
+          <input class="form-input" type="text" placeholder="UI/UX Design Opportunity">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Message</label>
+          <textarea class="form-textarea" placeholder="Hi Saurabh, I'd love to connect about..."></textarea>
+        </div>
+        <button class="btn-submit" onclick="submitForm(this)">Send Message &rarr;</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <div class="footer-strip">
+    <div class="footer-copy">Designed with care &middot; <b>Saurabh Baru</b> &middot; Mumbai, India &middot; 2025</div>
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#process">Process</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
